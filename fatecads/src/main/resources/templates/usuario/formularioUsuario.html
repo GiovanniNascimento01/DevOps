@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Cadastro de Usuários</h1>
+    <form th:action="@{/usuarios/salvar}" method="post" th:object="${usuario}">
+        <input type="hidden" th:field="*{idUsuario}" />
+
+        <label for="nomeUsuario">Nome: </label>
+        <input type="text" th:field="*{nomeUsuario}" />
+        <br />
+        <label for="emailUsuario">E-mail: </label>
+        <input type="text" th:field="*{emailUsuario}" />
+        <br />
+        <label for="loginUsuario">Login: </label>
+        <input type="text" th:field="*{loginUsuario}" />
+        <br />
+        <label for="senhaUsuario">senhaUsuario: </label>
+        <input type="text" th:field="*{senhaUsuario}" />
+        <br />
+        
+        <input type="submit" value="Salvar" />
+    </form>
+</body>
+</html>
