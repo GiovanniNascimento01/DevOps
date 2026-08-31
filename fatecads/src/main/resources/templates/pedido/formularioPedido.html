@@ -8,9 +8,9 @@
 <body>
     <h1 style="text-align: center;">Formulário de Pedidos</h1>
     <datalist id="listaAlunos">
-        <opyion th:each="aluno : ${alunos}"
+        <option th:each="aluno : ${alunos}"
                 th:value="${aluno.idAluno + ' - ' + aluno.nomeAluno'}">
-            </opyion>
+            </option>
     </datalist>
 
     <datalist id="listaProdutos">
